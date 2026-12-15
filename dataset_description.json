@@ -1,0 +1,35 @@
+{
+  "Name": "A multimodal dataset of human gait at different walking speeds established on injury-free adult participants.",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Schreiber, Céline",
+    "Moissenet, Florent"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the institutional medical ethic committee of the Rehazenter and follows the recommendations of the declaration of Helsinki."
+  ],
+  "HowToAcknowledge": "Please cite doi:10.6084/m9.figshare.7734767.v8 and Schreiber & Moissenet, Sci Data 6, 111 (2019), doi:10.1038/s41597-019-0124-4",
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.7734767.v8",
+      "URL": "https://figshare.com/articles/dataset/7734767/8",
+      "Version": "8"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-019-0124-4"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Rehazenter Adult Walking Dataset processing (upstream)",
+      "Description": "EMG band-pass filtered 30-300 Hz (4th order Butterworth) and trials cropped around the gait events, as described by the source paper"
+    },
+    {
+      "Name": "custom Python script (ezc3d, numpy, edfio)",
+      "Description": "c3d analog EMG channels converted V to uV and written to BDF; no further processing"
+    }
+  ]
+}

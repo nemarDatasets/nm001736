@@ -1,0 +1,24 @@
+{
+  "TaskName": "walking",
+  "TaskDescription": "Barefoot overground walking along a straight level walkway; speed condition given by the acq label (see README).",
+  "SamplingFrequency": 1500,
+  "EMGChannelCount": 8,
+  "RecordingType": "continuous",
+  "RecordingDuration": 4.94,
+  "PowerLineFrequency": "n/a",
+  "Manufacturer": "Noraxon",
+  "ManufacturersModelName": "Desktop DTS",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "SENIAM recommendations, 8 muscles of the right leg, 20 mm inter-electrode distance, Ambu Neuroline 720 10 mm electrodes",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "SoftwareFilters": {
+    "Butterworth bandpass": {
+      "Order": 4,
+      "LowCutoff": 30,
+      "HighCutoff": 300
+    }
+  },
+  "EMGElectrodeType": "surface",
+  "InterelectrodeDistance": 20
+}

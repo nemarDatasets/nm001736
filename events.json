@@ -1,0 +1,16 @@
+{
+  "onset": {
+    "Description": "Event time in seconds from the first analog sample of the cropped trial",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Instantaneous event",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Gait event label of the c3d EVENT group (Foot Strike1, Foot Strike2, Foot Off) as stored upstream; the paper states one right and one left gait cycle per trial"
+  },
+  "context": {
+    "Description": "Side of the event (Left or Right) as stored in the c3d EVENT group"
+  }
+}

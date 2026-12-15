@@ -1,0 +1,9 @@
+name	type	units	sampling_frequency	low_cutoff	high_cutoff	description
+R_tibialis_anter	EMG	uV	1500	30	300	Surface EMG, right tibialis anterior
+R_soleus	EMG	uV	1500	30	300	Surface EMG, right soleus
+R_gastrocnemius_	EMG	uV	1500	30	300	Surface EMG, right gastrocnemius medialis
+R_vastus_mediali	EMG	uV	1500	30	300	Surface EMG, right vastus medialis
+R_rectus_femoris	EMG	uV	1500	30	300	Surface EMG, right rectus femoris
+R_semitendinosus	EMG	uV	1500	30	300	Surface EMG, right semitendinosus
+R_gluteus_maximu	EMG	uV	1500	30	300	Surface EMG, right gluteus maximus
+R_gluteus_medius	EMG	uV	1500	30	300	Surface EMG, right gluteus medius
