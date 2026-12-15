@@ -1,0 +1,24 @@
+{
+  "participant_id": {
+    "Description": "Upstream subject folder YYYYNNN (acquisition year + passage number)"
+  },
+  "age": {
+    "Description": "Age from the SUBJECT parameter group of the c3d files",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "gender parameter of the c3d files (0: woman, 1: man)",
+    "Levels": {
+      "M": "man",
+      "F": "woman"
+    }
+  },
+  "weight": {
+    "Description": "Body mass from the c3d files, rounded",
+    "Units": "kg"
+  },
+  "height": {
+    "Description": "Height from the c3d files",
+    "Units": "m"
+  }
+}
