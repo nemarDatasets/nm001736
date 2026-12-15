@@ -1,54 +1,17 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A multimodal dataset of human gait at different walking speeds established on injury-free adult participants.",
+  "description": "This dataset provides processed surface electromyography (EMG) from 8 right-leg muscles of 50 injury-free adults walking at five speed conditions, totaling 1131 trials. It is a BIDS-EMG derivative of a published multimodal gait dataset, with band-pass filtered and cropped signals, gait events (foot strike and foot off), and participant demographics. Marker trajectories and ground reaction forces from the source are not included.",
+  "methods_description": "Surface EMG was recorded at 1500 Hz with a Noraxon Desktop DTS system using Ambu Neuroline 720 electrodes (20 mm inter-electrode distance, SENIAM recommendations). Participants walked at five speed conditions, three metronome-paced slow speeds, self-selected spontaneous speed, and self-selected fast speed. The source authors band-pass filtered the signals at 30-300 Hz (4th order Butterworth) and cropped trials around gait events. Signals were converted from V to uV and stored as 24-bit BDF.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Schreiber, Céline": {},
     "Moissenet, Florent": {
       "orcid": "0000-0001-6479-1911"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.7734767.v8",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0124-4",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001736",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001736",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "A multimodal dataset of human gait at different walking speeds established on injury-free adult participants.",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "emg"
-  ],
-  "resource_type_specific": "EMG Dataset",
-  "sizes": [
-    "98.38 MB (1133 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv"
-  ],
-  "description": "A BIDS-EMG derivative of a multimodal human gait dataset containing processed surface EMG from 8 right-leg muscles of 50 injury-free adults walking at five speed conditions. It comprises 1131 trials (about 0.77 hours) of band-pass filtered and cropped signals with foot strike and foot off events. Participant demographics are included. Marker trajectories and ground reaction forces from the source dataset are not converted.",
-  "methods_description": "Surface EMG was recorded at 1500 Hz with a Noraxon Desktop DTS system and Ambu Neuroline 720 electrodes (20 mm inter-electrode distance, SENIAM recommendations). Participants walked at five speed conditions: three metronome-paced slow speeds, a self-selected spontaneous speed, and a self-selected fast speed. Upstream processing applied a 30-300 Hz 4th-order Butterworth band-pass filter and cropped trials around gait events. Signals were converted from V to uV and stored as 24-bit BDF.",
   "keywords": [
     {
       "term": "EMG"
@@ -72,8 +35,45 @@
       "term": "walking speed"
     },
     {
-      "term": "lower limb muscles"
+      "term": "biomechanics"
     }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.7734767.v8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0124-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001736",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001736",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "sizes": [
+    "98.38 MB (1133 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
   ],
   "source_hash": "fc0ef7bcee04b9f22aecc0e8f678649c8d5cf9c9f7ab6d8cd27fd96ff4deafc6"
 }
