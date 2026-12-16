@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A multimodal dataset of human gait at different walking speeds established on injury-free adult participants.",
-  "description": "A BIDS-EMG derivative of a multimodal human gait dataset, containing processed surface EMG from 8 right-leg muscles of 50 injury-free adults walking at five speed conditions. It comprises 1131 walking trials (about 0.77 hours) with foot strike and foot off events. The EMG was band-pass filtered and cropped by the source authors and converted to BDF in microvolts.",
-  "methods_description": "Surface EMG was recorded at 1500 Hz with a Noraxon Desktop DTS system and Ambu Neuroline 720 electrodes (20 mm inter-electrode distance, SENIAM recommendations) from tibialis anterior, soleus, gastrocnemius medialis, vastus medialis, rectus femoris, semitendinosus, gluteus maximus and gluteus medius. Participants walked at five speed conditions: three metronome-paced slow speeds, self-selected spontaneous speed and self-selected fast speed. Upstream processing was a 30-300 Hz 4th-order Butterworth band-pass filter and cropping around gait events. The c3d analog channels were then converted from V to uV and written to 24-bit BDF.",
+  "description": "A BIDS-EMG derivative of a multimodal human gait dataset, containing band-pass filtered and cropped surface EMG from eight right-leg muscles of 50 injury-free adults walking at five speed conditions. It comprises 1131 trials (about 0.77 hours) sampled at 1500 Hz, with foot strike and foot off events. The data were converted from the original c3d files to BDF format with participant demographics.",
+  "methods_description": "Surface EMG was recorded with a Noraxon Desktop DTS system and Ambu Neuroline 720 electrodes (20 mm inter-electrode distance, SENIAM recommendations) at 1500 Hz from eight right-leg muscles. Participants walked at five speed conditions: three metronome-paced slow speeds, self-selected spontaneous speed and self-selected fast speed. Upstream processing applied a 4th-order Butterworth band-pass filter (30-300 Hz) and cropped trials around gait events. Signals were converted from V to uV and written to 24-bit BDF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,14 +17,14 @@
       "term": "EMG"
     },
     {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
       "term": "Gait",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
       "term": "Walking",
@@ -35,7 +35,7 @@
       "term": "walking speed"
     },
     {
-      "term": "healthy adults"
+      "term": "BIDS-EMG"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5916a7d4cd14d068d0f4de016c41c51ace822314eb52bc94e2b009dab5dc87ec"
+  "source_hash": "730799acbe3834affff527436a3c9c419e738f1700d937708e9d2ee834c28e76"
 }
