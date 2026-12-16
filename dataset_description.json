@@ -5,7 +5,7 @@
   "License": "CC-BY-4.0",
   "Version": "1.0.1",
   "Authors": [
-    "Schreiber, C\u00e9line",
+    "Schreiber, Céline",
     "Moissenet, Florent"
   ],
   "EthicsApprovals": [
@@ -31,5 +31,6 @@
       "Name": "custom Python script (ezc3d, numpy, edfio)",
       "Description": "c3d analog EMG channels converted V to uV and written to BDF; no further processing"
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001736"
 }
